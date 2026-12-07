@@ -7,6 +7,9 @@
 
 A comprehensive Laravel package that provides a PHP SDK for the [WAHA (WhatsApp HTTP API)](https://waha.devlike.pro/) service. This SDK is auto-generated from the WAHA Postman collection and wrapped with [SaloonPHP](https://docs.saloon.dev/) for elegant HTTP client functionality.
 
+> [!TIP]
+> Using Laravel Go or Laravel Rust? The same WAHA SDK, with a WhatsApp notification channel, is available as [laravel-waha-go](https://github.com/chengkangzai/laravel-waha-go) and [laravel-waha-rs](https://github.com/chengkangzai/laravel-waha-rs).
+
 ## What is WAHA?
 
 WAHA (WhatsApp HTTP API) is a service that provides HTTP RESTful API access to WhatsApp. It allows you to:
